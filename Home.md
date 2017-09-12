@@ -1,2 +1,39 @@
 
-# 课程3 什么是机器学习# 
+# 课程3 什么是机器学习
+1、决策树的例子是按照年龄和性别进行APP推荐
+2、朴素贝叶斯算法的例子是‘Spam’邮件
+3、线性回归的例子是预测房价
+4、对数几率回归(逻辑回归)的例子是学生是否录取，这个例子很像分类算法。给出已知结果的一些训练集，然后判断新数据的分类，是监督学习。
+5、支持向量机找到分类最好的线。找到点到线的最小距离，取最小距离最大的线。
+6、核函数在SVM中很常用，例子就是当一条简单的直线不能很好的分割类时，考虑到曲线或者三维平面，找到方法把两类点分开。
+7、神经网络输入层、中间层、输出层，中间层根据各自约束条件对输出数据进行判断，汇总到输出层，根据一个判断条件最后输出结果。
+8、K均值聚类算法就是非监督学习，事先没有给出数据的分类结果，通过算法分类。
+# 课程4 配置Anaconda
+1、安装包：conda install package_name=版本号
+2、卸载包：conda remove package_name
+3、更新包：conda update package_name 更新所有包：conda update --all
+4、列出已经安装的包：conda list
+5、搜索包：conda search search_term
+6、创建环境：conda create -n env_name list of packages 例：conda create -n py2 python=2
+7、进入环境：activate my_env    退出环境：deactivate
+8、保存包：conda env export > environnent.yaml
+9、通过环境文件创建环境：conda env create -f environment.yaml
+10、列出所有创建的环境：conda env list
+11、删除指定的环境：conda env remove -n env_name
+12、生成一个pip安装的需求表：pip freeze > requirement.txt
+# 课程5 配置jupyter notebook
+1、启动服务器：jupyter notebook
+2、Esc变成命令模式
+3、shift+tab显示使用提示
+4、markdown模式下：#：一级标题；##：二级标题；###：三级标题
+	链接：[名字]（URL）
+	斜体：_words_/*word*
+	粗体：**words**/__words__
+5、内联代码：'代码'
+	代码块：'''代码块'''/每行4缩进
+6、Latex格式数学符号：内联：$数学符号$ 数学符号块：$$符号$$
+7、magic命令：%作用于编辑行的命令；%%作用于单元格的命令
+8、magic命令预测运行时间：%timeit
+9、开启交互式调试器：%pdb；推出调试器：q
+10、转换notebook格式：终端中jupyter nbconvert --to html notebook.ipynb
+11、转换成幻灯片:jupyter nbconvert notebook.ipynb --to slides --post serve
