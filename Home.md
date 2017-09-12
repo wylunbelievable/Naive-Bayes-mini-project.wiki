@@ -1,5 +1,5 @@
-
-# 课程3 什么是机器学习
+# 欢迎
+##  课程3 什么是机器学习
 1、决策树的例子是按照年龄和性别进行APP推荐  
 2、朴素贝叶斯算法的例子是‘Spam’邮件  
 3、线性回归的例子是预测房价  
@@ -8,7 +8,7 @@
 6、核函数在SVM中很常用，例子就是当一条简单的直线不能很好的分割类时，考虑到曲线或者三维平面，找到方法把两类点分开。  
 7、神经网络输入层、中间层、输出层，中间层根据各自约束条件对输出数据进行判断，汇总到输出层，根据一个判断条件最后输出结果。
 8、K均值聚类算法就是非监督学习，事先没有给出数据的分类结果，通过算法分类。
-# 课程4 配置Anaconda
+## 课程4 配置Anaconda
 1、安装包：conda install package_name=版本号  
 2、卸载包：conda remove package_name  
 3、更新包：conda update package_name 更新所有包：conda update --all  
@@ -21,7 +21,7 @@
 10、列出所有创建的环境：conda env list  
 11、删除指定的环境：conda env remove -n env_name  
 12、生成一个pip安装的需求表：pip freeze > requirement.txt  
-# 课程5 配置jupyter notebook  
+## 课程5 配置jupyter notebook  
 1、启动服务器：jupyter notebook  
 2、Esc变成命令模式  
 3、shift+tab显示使用提示  
@@ -36,3 +36,8 @@
 9、开启交互式调试器：%pdb；推出调试器：q  
 10、转换notebook格式：终端中jupyter nbconvert --to html notebook.ipynb  
 11、转换成幻灯片:jupyter nbconvert notebook.ipynb --to slides --post serve  
+# 机器学习基础
+## 课程2
+1、频率最高处的值为众数。  
+2、分布的中间称为中位数。  
+3、众数会根据样本的不同而有差异
