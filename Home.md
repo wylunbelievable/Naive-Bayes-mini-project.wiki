@@ -69,6 +69,7 @@
 3、熵（Entropy)决定了决策树在何处分割数据。度量一系列样本杂质.最大值为1，最小为0.为0时，数据最纯。  
 4、信息增益（informatin gain) = entropy(parent)-[weight average]entropy(children),决策树会最大化信息增益。  
 5、决策树再有大量数据的情况下容易过拟合。
-
-
+## 课程12  
+1、数据类型包括：数据型（numerical）、分类特征（categorical）、时序数据（time series）、文本（text）。  
+2、
 
