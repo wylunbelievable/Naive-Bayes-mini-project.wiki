@@ -73,7 +73,7 @@
 1、数据类型包括：数据型（numerical）、分类特征（categorical）、时序数据（time series）、文本（text）。  
 ## 课程13
 1、回归的输出是连续值。  
-2、error = actual-predicted
+2、error = actual-predicted  
 3、用最小平方误差来得到回归拟合。  
 4、最小化误差平方和的算法：普通最小二乘法（OLS ordinary least squares）、梯度下降法（gradient descent）
 
