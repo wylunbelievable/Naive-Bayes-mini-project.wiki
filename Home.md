@@ -76,4 +76,16 @@
 2、error = actual-predicted  
 3、用最小平方误差来得到回归拟合。  
 4、最小化误差平方和的算法：普通最小二乘法（OLS ordinary least squares）、梯度下降法（gradient descent）
+5、如果使用距离的绝对值作为拟合参数的话会出现模糊性的问题。平行的拟合线之间，点到线距离的绝对值的和是相等的或近似的，这样会得到多条拟合线，不能得到最优结果。  
+6、最小平方和也有一个不足，数据点增多必然导致最小平方和误差增大。  
+7、R平方指标没有以上问题。r&sup2; answers the question: how much of my change in the output (y) explained by the change in the input (x)  
+8、0.0 < r&sup2; < 1.0（存疑） 越接近1代表拟合得越好，r&sup2; 不受训练数据点数量的影响。  
+## 课程15  
+1、残差：拟合过后，数据点到拟合线之间的误差。  
+2、去除异常值：先拟合，求残差，去掉最大残差~10%，再拟合......  
+
+  
+
+
+
 
