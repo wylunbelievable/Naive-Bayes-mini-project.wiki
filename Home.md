@@ -125,7 +125,8 @@
 ## 课程2
 1. 决策树中，OR\AND问题是线性的，复杂度是O（1）。XOR问题的复杂度是指数型的，复杂度是O(n&sup2;)  
 2. ID3算法：ID3算法是一种贪心算法，用来构造决策树。ID3算法起源于概念学习系统（CLS），以信息熵的下降速度为选取测试属性的标准，即在每个节点选取还尚未被用来划分的具有最高信息增益的属性作为划分标准，然后继续这个过程，直到生成的决策树能完美分类训练样例。
-3. 信息熵：$H = -\sum _{i=1}^{n}p(x_{i})log_{2}p(x_{i})$
+3. 信息熵：<script type="text/javascript" async src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-MML-AM_CHTML">
+</script>$H = -\sum _{i=1}^{n}p(x_{i})log_{2}p(x_{i})$
 4. ID3算法倾向于：  
 **1.在顶部分割较好的决策树**  
 **2.分类正确的决策树**  
